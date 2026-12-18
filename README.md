@@ -20,5 +20,6 @@ And I'm still working on some useful extensions for **TYPO3**<br />To get in tou
 - [youtubevideo](https://github.com/t3brightside/youtubevideo) - v3.1.2 compatibility release
 - [paginatedprocessors](https://github.com/t3brightside/paginatedprocessors) - v1.7.1 compatibility release
 <br />
-🍺 **Despite all human progress, beer remains tragically unfree!** <br>
+🍺
+**Despite all human progress, beer remains tragically unfree!** <br>
 Consider supporting the effort [directly](https://revolut.me/tanelpld) or via [GitHub](https://github.com/sponsors/t3brightside)
