@@ -6,7 +6,7 @@ Letely my focus have been shifted more towards custom projects like:
 - Couple wind and weather trackers: [WindTracker.online](https://windtracker.online) & [Ilmaime.ee](https://ilmaime.ee) 
 
 
-And I'm still working on some useful extensions for TYPO3 CMS<br />To get in touch with TYPO3 service requests and maintenance please visit: [t3brightside.com](https://t3brightside.com)
+And I'm still working on some useful extensions for **TYPO3**<br />To get in touch with TYPO3 service requests and maintenance please visit: [t3brightside.com](https://t3brightside.com)
 **🍺 Despite all human progress, beer remains tragically unfree!** <br>
 Consider supporting the effort [directly](https://revolut.me/tanelpld) or via [GitHub](https://github.com/sponsors/t3brightside)
 
