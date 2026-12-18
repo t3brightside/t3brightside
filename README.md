@@ -3,8 +3,10 @@
 Letely my focus have been shifted more towards custom projects like:
 - [KAMA content engine](https://kamaengine.com)
 - [Miliza music streamer software](https://miliza.eu)
+- Couple wind and weather trackers: [WindTracker.online](https://windtracker.online) & [Ilmaime.ee](https://ilmaime.ee) 
 
-And I'm working on some useful extensions for TYPO3 CMS<br />To get in touch with TYPO3 service requests and maintenance please visit: [t3brightside.com](https://t3brightside.com)
+
+And I'm still working on some useful extensions for TYPO3 CMS<br />To get in touch with TYPO3 service requests and maintenance please visit: [t3brightside.com](https://t3brightside.com)
 **🍺 Despite all human progress, beer remains tragically unfree!** <br>
 Consider supporting the effort [directly](https://revolut.me/tanelpld) or via [GitHub](https://github.com/sponsors/t3brightside)
 
@@ -21,9 +23,3 @@ Consider supporting the effort [directly](https://revolut.me/tanelpld) or via [G
 - [youtubevideo](https://github.com/t3brightside/youtubevideo) - v3.1.2 compatibility release
 - [paginatedprocessors](https://github.com/t3brightside/paginatedprocessors) - v1.7.1 compatibility release
 <br />
-
-**Other type of projects**
-<br /><br />
-Linux Hi-Fi media server called Miliza:  **[Miliza.eu](https://miliza.eu)**.
-
-Couple wind and weather trackers: [WindTracker.online](https://windtracker.online) & [Ilmaime.ee](https://ilmaime.ee) 
