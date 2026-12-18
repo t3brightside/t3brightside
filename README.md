@@ -7,9 +7,6 @@ Letely my focus have been shifted more towards custom projects like:
 
 
 And I'm still working on some useful extensions for **TYPO3**<br />To get in touch with TYPO3 service requests and maintenance please visit: [t3brightside.com](https://t3brightside.com)
-**🍺 Despite all human progress, beer remains tragically unfree!** <br>
-Consider supporting the effort [directly](https://revolut.me/tanelpld) or via [GitHub](https://github.com/sponsors/t3brightside)
-
 <br>
 
 **Ready for TYPO3 v14**<br />
@@ -23,3 +20,5 @@ Consider supporting the effort [directly](https://revolut.me/tanelpld) or via [G
 - [youtubevideo](https://github.com/t3brightside/youtubevideo) - v3.1.2 compatibility release
 - [paginatedprocessors](https://github.com/t3brightside/paginatedprocessors) - v1.7.1 compatibility release
 <br />
+**🍺 Despite all human progress, beer remains tragically unfree!** <br>
+Consider supporting the effort [directly](https://revolut.me/tanelpld) or via [GitHub](https://github.com/sponsors/t3brightside)
